@@ -1,9 +1,9 @@
 {
-    "name": "company/laravel-api-kit",
+    "name": "m-hidayatullahh/laravel-api-kit",
     "description": "Standardized API response envelope and global exception handling for Laravel 10 & 11.",
     "type": "library",
     "keywords": ["laravel", "api", "response", "exception", "standardization"],
-    "license": "proprietary",
+    "license": "MIT",
     "authors": [
         { "name": "M.Hidayatullah", "email": "dayattdev@gmail.com" }
     ],
